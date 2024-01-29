@@ -28,3 +28,39 @@ This is the technical writing portfolio of Paul Burciu.
    - check balance on a credit card
    - do refunds
 
+### Balance
+   You can use the balance request to find out what the available amount on credit card is
+
+   `GET` operation is only possible for this request!
+
+   End-point for this operation:
+
+   `{{baseUrl}}/v1/balance`
+
+   Responses will return standard code:
+
+   Response Code: `200: OK`
+
+   `{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "ron",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "ron",
+            "source_types": {
+                "card": 0
+              }
+          }
+      ]
+  }`
+
