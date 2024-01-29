@@ -21,6 +21,9 @@ This is the technical writing portfolio of Paul Burciu.
    What are the requests you can use
    What can you expect as a response
 
+   200 OK
+   400 Bad Request
+
 ## Functionality
    What can you do using the Stripe API
 
@@ -36,6 +39,8 @@ This is the technical writing portfolio of Paul Burciu.
    End-point for this operation:
 
    `{{baseUrl}}/v1/balance`
+
+#### Responses
 
    Responses will return standard code:
 
@@ -64,3 +69,6 @@ This is the technical writing portfolio of Paul Burciu.
       ]
   }`
 
+#### Parameters
+
+`parameter1`: This is used when you do action1; type; optional/mandatory; do we have prefixed values; enter an example
